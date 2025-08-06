@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Dashboard MQTT</title>
+</head>
+<body>
+    <div class="container">
+        <div class="dados">
+            <h1>Monitor DHT22</h1>
+            <P><strong>Temperatura:</strong><span id="temp">--</span></P>
+            <P><strong>Umidade:</strong><span id="Umid">--</span></P>
+        </div>
+
+        <div class="controle">
+            <h2>Controle dos LEDs</h2>
+            <div class="led-controls">
+                <div>
+                    <h4> 🟢 LED 1</h4>
+                    <button onclick="enviarComando('led1','ON')">Ligar</button>
+                    <button>Desligar</button>
+                </div>
+                <div>
+                    <h4> 🔵 LED 2</h4>
+                    <button onclick="enviarComando('led1','ON')" >Ligar</button>
+                    <button>Desligar</button>
+                </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.min.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
